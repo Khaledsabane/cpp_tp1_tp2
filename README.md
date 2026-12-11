@@ -8,6 +8,6 @@ L'objectif est de simuler un jeu de cartes Pokémon en utilisant l'héritage, le
 
 ## TP2 - Classification de séries temporelles
 
-L'objectif est de générer différents types de séries temporelles et de les classifier avec l'algorithme KNN. Trois mesures de distance sont implémentées : la distance euclidienne, DTW et EDR (question bonus).
+L'objectif est de générer différents types de séries temporelles et de les classifier avec l'algorithme KNN. Trois mesures de distance sont implémentées : la distance euclidienne, DTW et EDR.
 
 Le programme permet également de comparer les performances de classification selon la distance choisie et le nombre de voisins.
